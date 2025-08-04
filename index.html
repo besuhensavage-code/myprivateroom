@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini App Questionnaire</title>
+    <style>
+        body {
+            background-color: #cc0000;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+        .question {
+            display: none;
+            margin-top: 100px;
+        }
+        .active {
+            display: block;
+        }
+        button {
+            padding: 12px 24px;
+            margin: 10px;
+            font-size: 16px;
+            background-color: white;
+            color: #cc0000;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+        button:hover {
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <div id="q1" class="question active">
+        <h2>Are you 18+ y.o.?</h2>
+        <button onclick="nextQuestion('q2')">Yes</button>
+        <button onclick="exitApp()">No</button>
+    </div>
+
+    <div id="q2" class="question">
+        <h2>Are you ready to have fun?</h2>
+        <button onclick="redirect()">Yes</button>
+        <button onclick="exitApp()">No</button>
+    </div>
+
+    <script>
+        function nextQuestion(nextId) {
+            document.querySelector('.active').classList.remove('active');
+            document.getElementById(nextId).classList.add('active');
+        }
+
+        function redirect() {
+            window.location.href = "https://smsecureentry.com/SYcfcD7JWS";
+        }
+
+        function exitApp() {
+            window.close();
+        }
+    </script>
+</body>
+</html>
